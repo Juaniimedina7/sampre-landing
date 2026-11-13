@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import SponsorsMarquee from '@/components/SponsorsMarquee'
 import {
   ArrowLeft,
   Calendar,
@@ -323,6 +324,9 @@ export default function RallyPrehospitalarioPage() {
           </div>
         </div>
       </section>
+
+      {/* Auspiciantes */}
+      <SponsorsMarquee />
 
       {/* Inscripción */}
       <section id="inscripcion" className="py-16 md:py-24 bg-white">

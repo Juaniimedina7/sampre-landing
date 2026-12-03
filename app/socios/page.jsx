@@ -32,8 +32,8 @@ const titularExclusivos = [
 ]
 
 const precios = {
-  activo: '$60.000',
-  titular: '$80.000',
+  activo: '$80.000',
+  titular: '$100.000',
   sufijo: 'ARS / año',
 }
 

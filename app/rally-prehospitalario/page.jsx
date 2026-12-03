@@ -13,8 +13,9 @@ import {
   Shield,
   Clock,
   GraduationCap,
+  ExternalLink,
 } from 'lucide-react'
-import { logos, getImageUrl, upcomingEventImages } from '@/lib/images'
+import { logos, getImageUrl } from '@/lib/images'
 
 const objetivos = [
   'Evaluar competencias clínicas, técnicas y no técnicas en el ámbito prehospitalario.',
@@ -78,11 +79,14 @@ export default function RallyPrehospitalarioPage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={getImageUrl(upcomingEventImages.rallyPrehospitalario2026)}
-            alt="Rally Prehospitalario SAMPRE 2026"
+            src="/images/events/rally-2026/hero.jpg"
+            alt="Equipos campeón y subcampeón del Rally Prehospitalario SAMPRE 2026"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary-900/85 via-primary-900/75 to-secondary-900/85" />
+          {/* Overlay reforzado del lado del texto para contraste */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
+          <div className="absolute inset-0 bg-primary-900/35" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
         </div>
 
         <div className="relative container mx-auto px-4 py-20 md:py-28">
@@ -309,6 +313,17 @@ export default function RallyPrehospitalarioPage() {
           </div>
           <div className="max-w-6xl mx-auto">
             <EventCarousel photos={galeria} />
+          </div>
+          <div className="text-center mt-10">
+            <a
+              href="https://photos.app.goo.gl/JXdHJcq591zhdMv18"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-6 py-3 border-2 border-primary-600 text-primary-600 font-semibold rounded-lg hover:bg-primary-50 transition-colors"
+            >
+              Ver todas las fotos en Google Photos
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
           </div>
         </div>
       </section>

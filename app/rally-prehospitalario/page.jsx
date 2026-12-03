@@ -44,6 +44,11 @@ const equipos = [
   { name: 'SIES 107 Rosario', src: '/images/events/rally-2026/sies107-rosario.jpg' },
 ]
 
+// Fotos del evento (galería). Sin caption.
+const galeria = Array.from({ length: 24 }, (_, i) => ({
+  src: `/images/events/rally-2026/album/album-${String(i + 1).padStart(2, '0')}.jpg`,
+}))
+
 export default function RallyPrehospitalarioPage() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
@@ -289,6 +294,21 @@ export default function RallyPrehospitalarioPage() {
                 )
               })}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Galería del evento */}
+      <section id="galeria-evento" className="py-16 md:py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Galería del evento</h2>
+            <p className="text-gray-600 mt-3 max-w-2xl mx-auto">
+              Simulaciones, evaluación de jueces, charlas y premiación: así se vivieron las dos jornadas del Rally.
+            </p>
+          </div>
+          <div className="max-w-6xl mx-auto">
+            <EventCarousel photos={galeria} />
           </div>
         </div>
       </section>

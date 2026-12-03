@@ -24,10 +24,12 @@ export default function EventCarousel({ photos }) {
             className="snap-center shrink-0 w-[85%] sm:w-[60%] lg:w-[46%]"
           >
             <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-[3/2] bg-gray-100">
-              <img src={p.src} alt={p.name} className="w-full h-full object-cover" loading="lazy" />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-4">
-                <span className="text-white font-semibold drop-shadow">{p.name}</span>
-              </figcaption>
+              <img src={p.src} alt={p.name || 'Foto del evento'} className="w-full h-full object-cover" loading="lazy" />
+              {p.name && (
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-4">
+                  <span className="text-white font-semibold drop-shadow">{p.name}</span>
+                </figcaption>
+              )}
             </div>
           </figure>
         ))}

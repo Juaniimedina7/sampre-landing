@@ -1,6 +1,6 @@
 export const metadata = {
   title: 'Rally Prehospitalario SAMPRE 2026',
-  description: 'Competencia académica de simulación clínica en emergencias prehospitalarias. 14 y 15 de noviembre de 2026 en la Universidad Nacional Arturo Jauretche (UNAJ). Inscripciones abiertas.',
+  description: 'Así se vivió el Rally Prehospitalario SAMPRE 2026: competencia de simulación clínica en emergencias prehospitalarias, 14 y 15 de noviembre en la UNAJ. Campeón: NOT SAME · Subcampeón: SEL.',
   keywords: [
     'Rally Prehospitalario',
     'SAMPRE 2026',
@@ -11,7 +11,7 @@ export const metadata = {
   ],
   openGraph: {
     title: 'Rally Prehospitalario SAMPRE 2026',
-    description: 'Competencia académica de simulación clínica en emergencias prehospitalarias. 14 y 15 de noviembre de 2026 en UNAJ.',
+    description: 'Así se vivió el Rally Prehospitalario SAMPRE 2026 en la UNAJ. Campeón: NOT SAME · Subcampeón: SEL.',
     url: 'https://sampre.com.ar/rally-prehospitalario',
     type: 'website',
     images: [

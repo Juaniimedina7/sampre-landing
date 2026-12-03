@@ -45,9 +45,9 @@ const equipos = [
   { name: 'SIES 107 Rosario', src: '/images/events/rally-2026/sies107-rosario.jpg' },
 ]
 
-// Fotos del evento (galería). Sin caption.
-const galeria = Array.from({ length: 24 }, (_, i) => ({
-  src: `/images/events/rally-2026/album/album-${String(i + 1).padStart(2, '0')}.jpg`,
+// Fotos del evento (galería), subidas por SAMPRE. Sin caption.
+const galeria = Array.from({ length: 18 }, (_, i) => ({
+  src: `/images/events/rally-2026/album/evento-${String(i + 1).padStart(2, '0')}.jpg`,
 }))
 
 export default function RallyPrehospitalarioPage() {
@@ -128,7 +128,7 @@ export default function RallyPrehospitalarioPage() {
                 Ver resultados
               </a>
               <a
-                href="#galeria"
+                href="#galeria-evento"
                 className="inline-flex items-center px-6 py-3 border-2 border-white/80 text-white font-semibold rounded-lg hover:bg-white/10 transition-all"
               >
                 Ver galería
@@ -191,8 +191,8 @@ export default function RallyPrehospitalarioPage() {
         </div>
       </section>
 
-      {/* Galería / Equipos participantes */}
-      <section id="galeria" className="py-16 md:py-20">
+      {/* Equipos participantes */}
+      <section id="equipos" className="py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Equipos participantes</h2>
@@ -202,6 +202,32 @@ export default function RallyPrehospitalarioPage() {
           </div>
           <div className="max-w-6xl mx-auto">
             <EventCarousel photos={equipos} />
+          </div>
+        </div>
+      </section>
+
+      {/* Galería del evento */}
+      <section id="galeria-evento" className="py-16 md:py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Galería del evento</h2>
+            <p className="text-gray-600 mt-3 max-w-2xl mx-auto">
+              Simulaciones, evaluación de jueces, charlas y premiación: así se vivieron las dos jornadas del Rally.
+            </p>
+          </div>
+          <div className="max-w-6xl mx-auto">
+            <EventCarousel photos={galeria} />
+          </div>
+          <div className="text-center mt-10">
+            <a
+              href="https://photos.app.goo.gl/JXdHJcq591zhdMv18"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-6 py-3 border-2 border-primary-600 text-primary-600 font-semibold rounded-lg hover:bg-primary-50 transition-colors"
+            >
+              Ver todas las fotos en Google Photos
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
           </div>
         </div>
       </section>
@@ -298,32 +324,6 @@ export default function RallyPrehospitalarioPage() {
                 )
               })}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Galería del evento */}
-      <section id="galeria-evento" className="py-16 md:py-20">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-10">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Galería del evento</h2>
-            <p className="text-gray-600 mt-3 max-w-2xl mx-auto">
-              Simulaciones, evaluación de jueces, charlas y premiación: así se vivieron las dos jornadas del Rally.
-            </p>
-          </div>
-          <div className="max-w-6xl mx-auto">
-            <EventCarousel photos={galeria} />
-          </div>
-          <div className="text-center mt-10">
-            <a
-              href="https://photos.app.goo.gl/JXdHJcq591zhdMv18"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center px-6 py-3 border-2 border-primary-600 text-primary-600 font-semibold rounded-lg hover:bg-primary-50 transition-colors"
-            >
-              Ver todas las fotos en Google Photos
-              <ExternalLink className="ml-2 w-5 h-5" />
-            </a>
           </div>
         </div>
       </section>

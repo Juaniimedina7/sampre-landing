@@ -9,7 +9,7 @@ export default function FeaturedEvent() {
         <img
           src="/images/events/rally-2026/hero.jpg"
           alt="Rally Prehospitalario SAMPRE 2026 — equipos campeón y subcampeón"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-[center_28%]"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
         <div className="absolute inset-0 bg-primary-900/35" />

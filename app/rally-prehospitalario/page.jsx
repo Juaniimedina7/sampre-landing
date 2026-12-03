@@ -81,7 +81,7 @@ export default function RallyPrehospitalarioPage() {
           <img
             src="/images/events/rally-2026/hero.jpg"
             alt="Equipos campeón y subcampeón del Rally Prehospitalario SAMPRE 2026"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-[center_28%]"
           />
           {/* Overlay reforzado del lado del texto para contraste */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
